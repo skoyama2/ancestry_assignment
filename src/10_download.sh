@@ -2,7 +2,6 @@
 set -euo pipefail
 
 mkdir -p ../data ../{tmp,log,out}
-exec > ../log/reference.10_download.log 2>&1
 
 # Download the original reference metadata and GRCh38 high-LD regions.
 gcloud storage cp \
